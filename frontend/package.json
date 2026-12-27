@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@capacitor/android": "^8.7.2",
-    "@capacitor/cli": "^8.7.1",
+    "@capacitor/cli": "^8.7.2",
     "@capacitor/core": "^8.7.1",
     "@capacitor/network": "^8.0.2",
     "@capacitor/preferences": "^8.0.1",
