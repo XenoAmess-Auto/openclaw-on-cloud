@@ -27,8 +27,8 @@ importers:
         specifier: ^8.0.3
         version: 8.0.3(@capacitor/core@8.7.1)
       '@capacitor/splash-screen':
-        specifier: ^8.0.2
-        version: 8.0.2(@capacitor/core@8.7.1)
+        specifier: ^8.0.3
+        version: 8.0.3(@capacitor/core@8.7.1)
       '@capacitor/status-bar':
         specifier: ^8.0.4
         version: 8.0.4(@capacitor/core@8.7.1)
@@ -187,8 +187,8 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/splash-screen@8.0.2':
-    resolution: {integrity: sha512-0C6rYScr13WfAE9nPl4ScOQynmjFv9NT3Th+RZkD4ezYHmER6mcl1/lDYsv7jg3Rj3FOvLrlTlmNkUrr83kZzQ==}
+  '@capacitor/splash-screen@8.0.3':
+    resolution: {integrity: sha512-OB2VUTdaUEw4ldFuncx+jtP4XMkmghN+tZSf5HxI9Q5I//ZEYLXGTnnWc0byY/1sXopF1jWce6g1H5FyUWIS+A==}
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
@@ -2291,7 +2291,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.7.1
 
-  '@capacitor/splash-screen@8.0.2(@capacitor/core@8.7.1)':
+  '@capacitor/splash-screen@8.0.3(@capacitor/core@8.7.1)':
     dependencies:
       '@capacitor/core': 8.7.1
 
