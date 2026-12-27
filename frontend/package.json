@@ -35,7 +35,7 @@
     "@vueuse/core": "^12.5.0",
     "@xenova/transformers": "^2.17.2",
     "axios": "^1.23.0",
-    "dompurify": "^3.5.1",
+    "dompurify": "^3.5.2",
     "highlight.js": "^11.13.0",
     "jsencrypt": "3.5.4",
     "marked": "^17.0.6",
