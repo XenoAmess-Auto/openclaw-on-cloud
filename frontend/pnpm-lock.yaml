@@ -12,8 +12,8 @@ importers:
         specifier: ^8.7.2
         version: 8.7.2(@capacitor/core@8.7.1)
       '@capacitor/cli':
-        specifier: ^8.7.1
-        version: 8.7.1(supports-color@7.2.0)
+        specifier: ^8.7.2
+        version: 8.7.2(supports-color@7.2.0)
       '@capacitor/core':
         specifier: ^8.7.1
         version: 8.7.1
@@ -164,8 +164,8 @@ packages:
     peerDependencies:
       '@capacitor/core': ^8.7.0
 
-  '@capacitor/cli@8.7.1':
-    resolution: {integrity: sha512-IhwtNxlLSV4b0fvIxjyslDzTBVuhJ6ocZ65x1ROURNW7l7emQeZlEkcrr/6d+xG4iwej4ddget7m9PJOdFIISA==}
+  '@capacitor/cli@8.7.2':
+    resolution: {integrity: sha512-mLRyzNS5lCsg7IygoxKryRSHniGs77Uw2UurXc63cve95oNfmba6KlMAfxY847VhIB96XQfuEZ6TRFhD6izreg==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -1680,8 +1680,8 @@ packages:
   napi-build-utils@2.0.0:
     resolution: {integrity: sha512-GEbrYkbfF7MoNaoh2iGG84Mnf/WZfB0GdGEsM8wz7Expx/LlWf5U8t9nvJKXSp3qr5IsEbK04cBGhol/KwOsWA==}
 
-  native-run@2.0.3:
-    resolution: {integrity: sha512-U1PllBuzW5d1gfan+88L+Hky2eZx+9gv3Pf6rNBxKbORxi7boHzqiA6QFGSnqMem4j0A9tZ08NMIs5+0m/VS1Q==}
+  native-run@2.1.0:
+    resolution: {integrity: sha512-JhEph/fyMwBHmMLiZ1OZX8X92+N1gt5+/ecLtgeRbyDHIyIW7EDt0A3kBZu594y1P4yKDr1CIHe+DDYQ7ZlKjg==}
     engines: {node: '>=16.0.0'}
     hasBin: true
 
@@ -2252,7 +2252,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.7.1
 
-  '@capacitor/cli@8.7.1(supports-color@7.2.0)':
+  '@capacitor/cli@8.7.2(supports-color@7.2.0)':
     dependencies:
       '@ionic/cli-framework-output': 2.2.8(supports-color@7.2.0)
       '@ionic/utils-subprocess': 3.0.1(supports-color@7.2.0)
@@ -2262,7 +2262,7 @@ snapshots:
       env-paths: 2.2.1
       fs-extra: 11.4.0
       kleur: 4.1.5
-      native-run: 2.0.3(supports-color@7.2.0)
+      native-run: 2.1.0(supports-color@7.2.0)
       open: 8.4.2
       plist: 3.1.1
       prompts: 2.4.2
@@ -3747,7 +3747,7 @@ snapshots:
 
   napi-build-utils@2.0.0: {}
 
-  native-run@2.0.3(supports-color@7.2.0):
+  native-run@2.1.0(supports-color@7.2.0):
     dependencies:
       '@ionic/utils-fs': 3.1.7(supports-color@7.2.0)
       '@ionic/utils-terminal': 2.3.5(supports-color@7.2.0)
