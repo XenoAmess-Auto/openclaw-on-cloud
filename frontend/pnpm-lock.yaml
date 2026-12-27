@@ -33,8 +33,8 @@ importers:
         specifier: ^8.0.5
         version: 8.0.5(@capacitor/core@8.7.1)
       '@capacitor/toast':
-        specifier: ^8.0.1
-        version: 8.0.1(@capacitor/core@8.7.1)
+        specifier: ^8.0.2
+        version: 8.0.2(@capacitor/core@8.7.1)
       '@vue-flow/additional-components':
         specifier: ^1.3.3
         version: 1.3.3(@vue-flow/core@1.48.2(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
@@ -197,8 +197,8 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/toast@8.0.1':
-    resolution: {integrity: sha512-0uoyftoAeFjtOMiozBo7YXEo+zcpQCAxtBONSvrljJ05SKdlb1A8OFHaV/DZfIpGt+19kzUGaEaUemLdll4wUw==}
+  '@capacitor/toast@8.0.2':
+    resolution: {integrity: sha512-j5i6zj0O674GVfyvv5CTynAnt7MsBB2PFfID3XHzrfh4Iau4CVqGRziAKlo/BHi55NDYaLZfnqKEbfn7YLE+ag==}
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
@@ -2299,7 +2299,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.7.1
 
-  '@capacitor/toast@8.0.1(@capacitor/core@8.7.1)':
+  '@capacitor/toast@8.0.2(@capacitor/core@8.7.1)':
     dependencies:
       '@capacitor/core': 8.7.1
 
