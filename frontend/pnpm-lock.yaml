@@ -21,8 +21,8 @@ importers:
         specifier: ^8.0.2
         version: 8.0.2(@capacitor/core@8.7.1)
       '@capacitor/preferences':
-        specifier: ^8.0.1
-        version: 8.0.1(@capacitor/core@8.7.1)
+        specifier: ^8.0.2
+        version: 8.0.2(@capacitor/core@8.7.1)
       '@capacitor/share':
         specifier: ^8.0.3
         version: 8.0.3(@capacitor/core@8.7.1)
@@ -177,8 +177,8 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/preferences@8.0.1':
-    resolution: {integrity: sha512-T6no3ebi79XJCk91U3Jp/liJUwgBdvHR+s6vhvPkPxSuch7z3zx5Rv1bdWM6sWruNx+pViuEGqZvbfCdyBvcHQ==}
+  '@capacitor/preferences@8.0.2':
+    resolution: {integrity: sha512-TPiMX0llV0buzwFXfEW/fZv1qxJY5fuqWBuJ/wGXOz8uszfjzMSSB9JK1H+QGJdBB1exrr1Xnez2CpC7g9+F0g==}
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
@@ -2283,7 +2283,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.7.1
 
-  '@capacitor/preferences@8.0.1(@capacitor/core@8.7.1)':
+  '@capacitor/preferences@8.0.2(@capacitor/core@8.7.1)':
     dependencies:
       '@capacitor/core': 8.7.1
 
