@@ -30,8 +30,8 @@ importers:
         specifier: ^8.0.3
         version: 8.0.3(@capacitor/core@8.7.1)
       '@capacitor/status-bar':
-        specifier: ^8.0.4
-        version: 8.0.4(@capacitor/core@8.7.1)
+        specifier: ^8.0.5
+        version: 8.0.5(@capacitor/core@8.7.1)
       '@capacitor/toast':
         specifier: ^8.0.1
         version: 8.0.1(@capacitor/core@8.7.1)
@@ -192,8 +192,8 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/status-bar@8.0.4':
-    resolution: {integrity: sha512-ZMzBUyHBzwDUxcHadEhvOvmoPmMQGMZgaMRJu8ohELeI6IaxoVH9ZhdF/OHnY3/yykv3Glev8Tnbh4aZY/0B0w==}
+  '@capacitor/status-bar@8.0.5':
+    resolution: {integrity: sha512-6pNQfq4/DRcpSUs3UT0G7Q8NjwjwVYbEbISOjtJYkQBrA+PfmQDMUTRXcsSPUq3bbQPQpfw1MIQHp8ej+Z55cA==}
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
@@ -2295,7 +2295,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.7.1
 
-  '@capacitor/status-bar@8.0.4(@capacitor/core@8.7.1)':
+  '@capacitor/status-bar@8.0.5(@capacitor/core@8.7.1)':
     dependencies:
       '@capacitor/core': 8.7.1
 
