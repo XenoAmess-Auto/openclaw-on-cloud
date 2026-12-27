@@ -21,7 +21,7 @@
     "@capacitor/android": "^8.6.3",
     "@capacitor/cli": "^8.7.1",
     "@capacitor/core": "^8.7.1",
-    "@capacitor/network": "^8.0.1",
+    "@capacitor/network": "^8.0.2",
     "@capacitor/preferences": "^8.0.1",
     "@capacitor/share": "^8.0.3",
     "@capacitor/splash-screen": "^8.0.2",
